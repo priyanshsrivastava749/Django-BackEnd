@@ -8,4 +8,8 @@ def courseDetail(request,courseid):
   return HttpResponse(courseid)
 
 def home(request):
-  return render(request,"index.html")
+  data = {
+    'title':'home-page',
+    'first':' Very Happy Diwali To You People'
+  }
+  return render(request,"index.html",data)
