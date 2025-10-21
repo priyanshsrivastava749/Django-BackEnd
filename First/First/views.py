@@ -15,6 +15,7 @@ def home(request):
     'student_details':[
       {'name':'priyansh','phone':7488857952},
       {'name':'testing','phone':8210882557}
-    ]
+    ],
+    'numbers':[1,2,3,4,5,6,7,8,9]
   }
   return render(request,"index.html",data)
