@@ -7,5 +7,20 @@
 </head>
 <body>
   <h1>Hello Duniya!{{first}}</h1>
+  {% for n in clist %}
+  <div>{{n}}</div>
+  {% endfor %}
+  <table >
+    <tr>
+    <th>Name</th>
+    <th>Phone</th>
+  </tr>
+  {%for d in student_details%}
+  <tr>
+    <td>{{d.name}}</td>
+    <td>{{d.phone}}</td>
+  </tr>
+  {% endfor %}
+  </table>
 </body>
 </html>
